@@ -1,0 +1,15 @@
+$kind: http-request
+name: http://localhost:5173/api/crops
+description: ""
+url: http://localhost:5000/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"deepa.test@example.com\",\r
+
+    \  \"password\": \"Test123456\"\r
+
+    }"
+order: 1000
