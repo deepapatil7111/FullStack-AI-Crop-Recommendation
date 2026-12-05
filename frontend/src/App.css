@@ -1526,3 +1526,3322 @@ button {
   flex-shrink: 0;
   margin-top: 1px;
 }
+
+/* ============================================
+   AGROSMART - COLORFUL MODERN DESIGN
+   Add at the END of App.css
+============================================ */
+
+:root {
+  --agri-green: #238b45;
+  --agri-dark: #14532d;
+  --agri-lime: #c8ef72;
+  --agri-orange: #ff9f43;
+  --agri-yellow: #ffd166;
+  --agri-blue: #64b5f6;
+  --agri-purple: #aa8be8;
+  --agri-pink: #ff91a4;
+  --agri-bg: #f8faf4;
+  --agri-text: #263b2d;
+  --agri-muted: #849087;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--agri-bg);
+  color: var(--agri-text);
+}
+
+/* GLOBAL */
+
+button {
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(255, 159, 67, 0.35);
+  outline-offset: 2px;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: #c8ef72;
+  color: #14532d;
+}
+
+/* ============================================
+   LOGIN AND REGISTER
+============================================ */
+
+.auth-page {
+  background: #fffaf0;
+}
+
+.auth-visual {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(20, 83, 45, 0.95),
+      rgba(35, 139, 69, 0.82),
+      rgba(255, 159, 67, 0.35)
+    ),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400");
+  background-size: cover;
+  background-position: center;
+}
+
+.brand {
+  color: white;
+}
+
+.brand svg {
+  color: var(--agri-yellow);
+}
+
+.welcome-tag {
+  background: rgba(200, 239, 114, 0.18);
+  border: 1px solid rgba(200, 239, 114, 0.35);
+  color: #e8ffb7;
+}
+
+.visual-content h1 {
+  letter-spacing: -1.5px;
+}
+
+.visual-content p {
+  color: #f0f9e9;
+}
+
+.feature-list svg {
+  color: var(--agri-yellow);
+}
+
+.auth-form-section {
+  background:
+    radial-gradient(circle at top right, #fff0d9, transparent 35%),
+    radial-gradient(circle at bottom left, #e5f6df, transparent 40%),
+    #ffffff;
+}
+
+.auth-form-card {
+  padding: 10px;
+}
+
+.form-tag {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: #e9f7df;
+  color: var(--agri-green);
+}
+
+.auth-form-card h2 {
+  color: var(--agri-dark);
+  letter-spacing: -1px;
+}
+
+.form-description {
+  color: #829087;
+}
+
+.auth-form-card label {
+  color: #385541;
+}
+
+.auth-form-card input {
+  background: #fffefa;
+  border: 1.5px solid #e5ebdf;
+  border-radius: 12px;
+}
+
+.auth-form-card input:hover {
+  border-color: #a8d49a;
+}
+
+.auth-form-card input:focus {
+  border-color: var(--agri-green);
+  box-shadow: 0 0 0 4px rgba(35, 139, 69, 0.10);
+}
+
+.auth-form-card button {
+  background: linear-gradient(120deg, #238b45, #45a95e);
+  border-radius: 12px;
+  box-shadow: 0 7px 18px rgba(35, 139, 69, 0.16);
+}
+
+.auth-form-card button:hover {
+  background: linear-gradient(120deg, #176d35, #238b45);
+  box-shadow: 0 10px 22px rgba(35, 139, 69, 0.22);
+  transform: translateY(-2px);
+}
+
+.form-bottom a {
+  color: var(--agri-green);
+}
+
+.error-message {
+  border: 1px solid #ffcaca;
+  background: #fff1ef;
+  color: #c24136;
+}
+
+.success-message {
+  border: 1px solid #bde6a9;
+  background: #effbe8;
+  color: #26723d;
+}
+
+.mobile-brand {
+  color: var(--agri-green);
+}
+
+/* ============================================
+   DASHBOARD SIDEBAR
+============================================ */
+
+.new-dashboard {
+  background: #f7f9f3;
+  color: var(--agri-text);
+}
+
+.new-sidebar {
+  background: linear-gradient(
+    180deg,
+    #14532d 0%,
+    #176b3c 55%,
+    #238b45 100%
+  );
+}
+
+.new-brand-icon {
+  background: linear-gradient(135deg, #d9f99d, #a3e635);
+  color: #14532d;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.new-nav-link {
+  border-radius: 12px;
+}
+
+.new-nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.new-nav-link.selected {
+  background: linear-gradient(110deg, #ffb454, #ff923e);
+  color: #4b2b0b;
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 5px 16px rgba(255, 159, 67, 0.22);
+}
+
+.new-nav-link.selected svg {
+  color: #693a0a;
+}
+
+.new-logout:hover {
+  background: rgba(255, 145, 164, 0.18);
+  color: #ffd3dc;
+}
+
+/* ============================================
+   DASHBOARD TOPBAR
+============================================ */
+
+.new-topbar {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #edf0e6;
+}
+
+.new-menu-button:hover {
+  background: #eaf7df;
+  border-color: #c4e4a8;
+  color: var(--agri-green);
+}
+
+.new-breadcrumb strong {
+  color: var(--agri-dark);
+}
+
+.new-search {
+  background: #f8faf4;
+  border-color: #e8eddf;
+}
+
+.new-search:focus-within {
+  border-color: #8dcf83;
+  box-shadow: 0 0 0 3px rgba(35, 139, 69, 0.08);
+}
+
+.new-notification:hover {
+  background: #fff2df;
+  color: #d17b27;
+}
+
+.new-notification span {
+  background: var(--agri-orange);
+}
+
+.new-avatar {
+  background: linear-gradient(135deg, #d9f99d, #a7e8a0);
+  color: var(--agri-dark);
+}
+
+/* ============================================
+   DASHBOARD HERO
+============================================ */
+
+.new-hero {
+  background:
+    linear-gradient(
+      105deg,
+      rgba(20, 83, 45, 0.97),
+      rgba(35, 139, 69, 0.88),
+      rgba(255, 159, 67, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400");
+  background-position: center;
+  background-size: cover;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 15px 35px rgba(35, 139, 69, 0.15);
+}
+
+.new-hero h1 span {
+  color: var(--agri-yellow);
+}
+
+.new-hero-badge {
+  background: rgba(200, 239, 114, 0.16);
+  border-color: rgba(200, 239, 114, 0.35);
+  color: #e5ffbd;
+}
+
+.new-hero-button {
+  background: linear-gradient(120deg, #ffd166, #ffad52);
+  color: #57350c;
+  border-radius: 11px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.new-hero-button:hover {
+  background: #fff0bb;
+  color: #57350c;
+}
+
+.hero-plant {
+  color: #d6f99c;
+}
+
+.hero-floating-card {
+  background: rgba(255, 255, 255, 0.17);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ============================================
+   DASHBOARD STATISTICS
+============================================ */
+
+.new-stat-card {
+  border-radius: 18px;
+  border: 1px solid #edf0e6;
+  box-shadow: 0 5px 18px rgba(35, 70, 35, 0.035);
+}
+
+.new-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 13px 28px rgba(35, 70, 35, 0.09);
+}
+
+.new-stat-card:nth-child(1) {
+  border-top: 4px solid #45ad64;
+}
+
+.new-stat-card:nth-child(2) {
+  border-top: 4px solid #64b5f6;
+}
+
+.new-stat-card:nth-child(3) {
+  border-top: 4px solid #ffad52;
+}
+
+.new-stat-card:nth-child(4) {
+  border-top: 4px solid #aa8be8;
+}
+
+.stat-green {
+  background: #e5f6e6;
+  color: #238b45;
+}
+
+.stat-blue {
+  background: #e6f2ff;
+  color: #3286d1;
+}
+
+.stat-amber {
+  background: #fff1dc;
+  color: #d8892e;
+}
+
+.stat-purple {
+  background: #f0e9ff;
+  color: #8a65ca;
+}
+
+.new-stat-card h2 {
+  color: var(--agri-dark);
+}
+
+/* ============================================
+   FEATURE CARDS
+============================================ */
+
+.new-feature-card {
+  border-radius: 19px;
+  border: 1px solid #edf0e6;
+  box-shadow: 0 5px 18px rgba(35, 70, 35, 0.035);
+}
+
+.new-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(35, 70, 35, 0.09);
+}
+
+.new-feature-green {
+  --feature-color: #238b45;
+  --feature-tint: #e7f7e8;
+  --feature-border: #cde9d0;
+}
+
+.new-feature-blue {
+  --feature-color: #3286d1;
+  --feature-tint: #e7f2ff;
+  --feature-border: #cde3fa;
+}
+
+.new-feature-orange {
+  --feature-color: #d8892e;
+  --feature-tint: #fff2df;
+  --feature-border: #f6dfbd;
+}
+
+.new-feature-purple {
+  --feature-color: #8a65ca;
+  --feature-tint: #f1eaff;
+  --feature-border: #e3d6fa;
+}
+
+.new-feature-action {
+  border-radius: 10px;
+}
+
+/* ============================================
+   BOTTOM BANNER
+============================================ */
+
+.new-bottom-banner {
+  background: linear-gradient(110deg, #e8f8df, #fff3df);
+  border: 1px solid #dcebd1;
+  border-radius: 18px;
+}
+
+.new-bottom-icon {
+  background: linear-gradient(135deg, #d8f99d, #b2e7a2);
+  color: #26723d;
+}
+
+.new-bottom-banner > button {
+  background: linear-gradient(120deg, #238b45, #45a95e);
+  border-radius: 10px;
+}
+
+.new-bottom-banner > button:hover {
+  background: #14532d;
+}
+
+/* ============================================
+   RECOMMENDATION PAGE
+============================================ */
+
+.recommendation-page {
+  background:
+    radial-gradient(circle at top left, #fff0d9, transparent 28%),
+    radial-gradient(circle at bottom right, #e2f5e1, transparent 30%),
+    #f8faf4;
+}
+
+.recommendation-header {
+  border-bottom: 1px solid #edf0e6;
+}
+
+.recommendation-brand {
+  color: var(--agri-green);
+}
+
+.recommendation-header button {
+  background: #eaf7df;
+  color: var(--agri-green);
+}
+
+.recommendation-header button:hover {
+  background: #d8efc7;
+}
+
+.recommendation-heading span {
+  background: #e8f6dc;
+  color: var(--agri-green);
+}
+
+.recommendation-heading h1 {
+  color: var(--agri-dark);
+}
+
+.recommendation-form {
+  border: 1px solid #e9efdf;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(35, 70, 35, 0.07);
+}
+
+.form-section-title {
+  color: var(--agri-green);
+}
+
+.form-section-title > svg {
+  background: #e8f6dc;
+  color: var(--agri-green);
+}
+
+.recommendation-grid input {
+  border-radius: 11px;
+  background: #fffefa;
+}
+
+.recommendation-grid input:focus {
+  border-color: #45a95e;
+  box-shadow: 0 0 0 4px rgba(35, 139, 69, 0.09);
+}
+
+.recommendation-submit {
+  background: linear-gradient(120deg, #238b45, #45a95e, #83bd50);
+  border-radius: 12px;
+  box-shadow: 0 7px 18px rgba(35, 139, 69, 0.16);
+}
+
+.recommendation-submit:hover {
+  background: linear-gradient(120deg, #176d35, #238b45);
+  transform: translateY(-3px);
+}
+
+/* ============================================
+   RECOMMENDATION RESULTS
+============================================ */
+
+.recommendation-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.recommendation-result-card {
+  border: 1px solid #e6eddd;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 7px 20px rgba(35, 70, 35, 0.05);
+  transition: all 0.25s ease;
+}
+
+.recommendation-result-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(35, 70, 35, 0.09);
+}
+
+.recommendation-result-card:nth-child(1) {
+  border-top: 4px solid #45ad64;
+}
+
+.recommendation-result-card:nth-child(2) {
+  border-top: 4px solid #64b5f6;
+}
+
+.recommendation-result-card:nth-child(3) {
+  border-top: 4px solid #ffad52;
+}
+
+.recommendation-result-card h2 {
+  color: var(--agri-dark);
+}
+
+.recommendation-error {
+  border: 1px solid #ffcaca;
+}
+
+/* ============================================
+   INPUT ICONS AND OTP HELPERS
+============================================ */
+
+.input-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-icon-wrapper svg {
+  position: absolute;
+  left: 15px;
+  color: #8ca18d;
+  pointer-events: none;
+}
+
+.input-icon-wrapper input {
+  width: 100%;
+  padding-left: 45px;
+  margin-bottom: 0;
+}
+
+.change-email-btn {
+  background: transparent !important;
+  color: var(--agri-green) !important;
+  box-shadow: none !important;
+  min-height: auto !important;
+  padding: 5px 0 !important;
+  margin: 10px 0 !important;
+}
+
+.change-email-btn:hover {
+  color: var(--agri-orange) !important;
+  transform: none !important;
+}
+
+/* ============================================
+   ANIMATIONS
+============================================ */
+
+@keyframes agriFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.new-hero,
+.new-stat-card,
+.new-feature-card,
+.recommendation-form,
+.recommendation-result-card {
+  animation: agriFadeUp 0.55s ease both;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+============================================ */
+
+@media (max-width: 1000px) {
+  .recommendation-results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .auth-form-section {
+    background:
+      radial-gradient(circle at top right, #fff0d9, transparent 40%),
+      #ffffff;
+  }
+
+  .auth-form-card {
+    max-width: 470px;
+  }
+}
+
+@media (max-width: 650px) {
+  .recommendation-results {
+    grid-template-columns: 1fr;
+  }
+
+  .recommendation-heading h1 {
+    font-size: 28px;
+  }
+
+  .new-hero {
+    border-radius: 16px;
+  }
+
+  .new-stat-card,
+  .new-feature-card {
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-form-card h2 {
+    font-size: 28px;
+  }
+
+  .recommendation-form {
+    padding: 20px 15px;
+  }
+
+  .new-dashboard-content {
+    padding: 14px 10px;
+  }
+
+  .new-bottom-banner {
+    padding: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =====================================
+   AGROSMART COLORFUL CROP LIBRARY
+===================================== */
+
+.crop-library-page {
+  min-height: 100vh;
+  background: #f7faf3;
+  color: #193b29;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.crop-library-header {
+  min-height: 82px;
+  padding: 14px 6%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e9f0e5;
+}
+
+.crop-library-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.crop-library-logo {
+  width: 46px;
+  height: 46px;
+  background: #e5f8d9;
+  color: #258b45;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+}
+
+.crop-library-brand h2 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #1c6338;
+}
+
+.crop-library-brand span {
+  font-size: 11px;
+  color: #849489;
+}
+
+.crop-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1px solid #dceadd;
+  border-radius: 12px;
+  background: #f4faf2;
+  color: #28663d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.crop-back-button:hover {
+  background: #238b45;
+  color: white;
+}
+
+.crop-library-container {
+  width: 90%;
+  max-width: 1350px;
+  margin: auto;
+  padding: 35px 0 20px;
+}
+
+/* Hero section */
+
+.crop-library-hero {
+  min-height: 310px;
+  padding: 45px 55px;
+  border-radius: 28px;
+  background: linear-gradient(115deg, #dff6d7, #f4fbdc 55%, #fff0d5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.crop-hero-content {
+  max-width: 650px;
+  z-index: 1;
+}
+
+.crop-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffffb8;
+  color: #278448;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.crop-hero-content h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.2;
+  margin: 20px 0 12px;
+  font-weight: 800;
+  color: #194b2d;
+}
+
+.crop-hero-content h1 span {
+  color: #e58b25;
+}
+
+.crop-hero-content > p {
+  color: #627968;
+  line-height: 1.8;
+  max-width: 560px;
+  font-size: 14px;
+}
+
+.crop-hero-stats {
+  display: flex;
+  gap: 35px;
+  margin-top: 25px;
+}
+
+.crop-hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.crop-hero-stats strong {
+  font-size: 25px;
+  color: #248449;
+}
+
+.crop-hero-stats span {
+  color: #718274;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.crop-hero-illustration {
+  width: 270px;
+  height: 240px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.crop-hero-circle {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #a8df8c, #65bd77);
+  color: white;
+  box-shadow: 0 20px 45px #4a9b5b35;
+}
+
+.crop-floating-icon {
+  position: absolute;
+  font-size: 35px;
+  background: white;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px #285b2920;
+}
+
+.crop-float-one {
+  top: 5px;
+  right: 5px;
+}
+
+.crop-float-two {
+  bottom: 0;
+  left: 5px;
+}
+
+.crop-float-three {
+  bottom: 20px;
+  right: 0;
+}
+
+/* Toolbar */
+
+.crop-library-toolbar {
+  margin: 42px 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.crop-section-label {
+  color: #e18c31;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.crop-library-toolbar h2 {
+  font-size: 27px;
+  margin: 7px 0 5px;
+  color: #214d31;
+}
+
+.crop-library-toolbar p {
+  font-size: 13px;
+  color: #819087;
+}
+
+.crop-search-box {
+  width: 320px;
+  height: 49px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #e4ece2;
+  border-radius: 14px;
+  color: #5a9c68;
+  box-shadow: 0 5px 18px #315e3010;
+}
+
+.crop-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #254a31;
+}
+
+/* Crop cards */
+
+.crop-library-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.crop-library-card {
+  padding: 23px;
+  border-radius: 21px;
+  background: white;
+  border: 1px solid #eaf0e7;
+  box-shadow: 0 7px 25px #254b2d09;
+  transition: transform 0.25s, box-shadow 0.25s;
+  min-width: 0;
+}
+
+.crop-library-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px #254b2d16;
+}
+
+.crop-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 17px;
+}
+
+.crop-card-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+}
+
+.crop-card-number {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  opacity: 0.65;
+}
+
+.crop-library-card h3 {
+  font-size: 23px;
+  color: #254d32;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+.crop-card-scientific {
+  font-size: 12px;
+  font-style: italic;
+  color: #8b998e;
+  margin-bottom: 13px;
+}
+
+.crop-card-description {
+  color: #697b6d;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 44px;
+}
+
+.crop-card-divider {
+  height: 1px;
+  background: #eaf0e8;
+  margin: 19px 0;
+}
+
+.crop-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.crop-detail-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+}
+
+.crop-detail-row div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.crop-detail-row span {
+  font-size: 11px;
+  color: #87958a;
+}
+
+.crop-detail-row strong {
+  font-size: 12px;
+  color: #345640;
+  overflow-wrap: anywhere;
+}
+
+.crop-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid #edf1eb;
+  padding-top: 16px;
+  margin-top: 18px;
+}
+
+.crop-card-footer span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #718879;
+}
+
+/* Color variations */
+
+.crop-color-green .crop-card-icon,
+.crop-color-green .crop-detail-icon {
+  background: #e4f7df;
+  color: #31964d;
+}
+
+.crop-color-green .crop-card-number {
+  color: #31964d;
+}
+
+.crop-color-orange .crop-card-icon,
+.crop-color-orange .crop-detail-icon {
+  background: #fff0dd;
+  color: #e89535;
+}
+
+.crop-color-orange .crop-card-number {
+  color: #e89535;
+}
+
+.crop-color-blue .crop-card-icon,
+.crop-color-blue .crop-detail-icon {
+  background: #e3f2ff;
+  color: #4b9ed8;
+}
+
+.crop-color-blue .crop-card-number {
+  color: #4b9ed8;
+}
+
+.crop-color-purple .crop-card-icon,
+.crop-color-purple .crop-detail-icon {
+  background: #f0eaff;
+  color: #9274d2;
+}
+
+.crop-color-purple .crop-card-number {
+  color: #9274d2;
+}
+
+.crop-color-pink .crop-card-icon,
+.crop-color-pink .crop-detail-icon {
+  background: #ffe8ee;
+  color: #df7b9b;
+}
+
+.crop-color-pink .crop-card-number {
+  color: #df7b9b;
+}
+
+.crop-color-yellow .crop-card-icon,
+.crop-color-yellow .crop-detail-icon {
+  background: #fff6d9;
+  color: #c79a27;
+}
+
+.crop-color-yellow .crop-card-number {
+  color: #c79a27;
+}
+
+/* Messages */
+
+.crop-library-message {
+  padding: 55px 20px;
+  margin: 20px 0;
+  text-align: center;
+  background: white;
+  border: 1px solid #e9f0e6;
+  border-radius: 20px;
+  color: #529b63;
+}
+
+.crop-library-message h3 {
+  color: #28553a;
+  margin: 12px 0 7px;
+}
+
+.crop-library-message p {
+  color: #819087;
+  font-size: 13px;
+}
+
+.crop-loading-icon {
+  animation: crop-spin 1.2s linear infinite;
+}
+
+@keyframes crop-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.crop-error-box {
+  color: #df7777;
+}
+
+.crop-error-box button {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #238b45;
+  color: white;
+  border: none;
+  padding: 11px 19px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Footer */
+
+.crop-library-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  color: #6d9874;
+  margin: 45px 0 20px;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .crop-library-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .crop-hero-illustration {
+    width: 210px;
+  }
+}
+
+@media (max-width: 650px) {
+  .crop-library-header {
+    padding: 12px 5%;
+  }
+
+  .crop-library-brand span {
+    display: none;
+  }
+
+  .crop-back-button {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .crop-library-container {
+    width: 92%;
+    padding-top: 20px;
+  }
+
+  .crop-library-hero {
+    padding: 30px 23px;
+    min-height: auto;
+  }
+
+  .crop-hero-illustration {
+    display: none;
+  }
+
+  .crop-hero-content h1 {
+    font-size: 32px;
+  }
+
+  .crop-library-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .crop-search-box {
+    width: 100%;
+  }
+
+  .crop-library-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .crop-library-card {
+    padding: 21px;
+  }
+}
+
+/* ==========================================
+   AGROSMART PREMIUM CROP LIBRARY
+   Matches CropInfo.jsx agro-* classes
+========================================== */
+
+.agro-crop-page {
+  min-height: 100vh;
+  padding-bottom: 25px;
+  background: #f7faf3;
+  color: #193b29;
+  font-family: 'DM Sans', sans-serif;
+  overflow: hidden;
+}
+
+.agro-crop-page button {
+  font-family: inherit;
+}
+
+/* NAVBAR */
+
+.agro-crop-nav {
+  min-height: 82px;
+  padding: 12px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  border-bottom: 1px solid #e9f0e5;
+}
+
+.agro-crop-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agro-brand-symbol {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #d9f99d, #a7e8a0);
+  color: #176b39;
+}
+
+.agro-crop-brand h2 {
+  color: #14532d;
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+}
+
+.agro-crop-brand h2 span {
+  color: #e99a3b;
+}
+
+.agro-crop-brand small {
+  color: #8a998d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.agro-nav-center {
+  color: #39854c;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.agro-nav-active {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.agro-nav-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 1px solid #dceadd;
+  border-radius: 11px;
+  background: #f4faf2;
+  color: #28663d;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.agro-nav-back:hover {
+  background: #238b45;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* HERO */
+
+.agro-crop-hero {
+  position: relative;
+  margin: 30px auto 0;
+  width: 90%;
+  max-width: 1400px;
+  padding: 48px 50px 28px;
+  overflow: hidden;
+  border-radius: 26px;
+  background: linear-gradient(115deg, #123f29, #237b43 60%, #76a84b);
+  color: white;
+  box-shadow: 0 16px 35px rgba(30, 91, 48, .13);
+}
+
+.agro-hero-orb {
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.agro-orb-one {
+  width: 420px;
+  height: 420px;
+  right: -100px;
+  top: -200px;
+}
+
+.agro-orb-two {
+  width: 310px;
+  height: 310px;
+  right: 20px;
+  bottom: -210px;
+}
+
+.agro-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.agro-hero-left {
+  max-width: 650px;
+}
+
+.agro-hero-badge {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border: 1px solid rgba(200,239,114,.3);
+  border-radius: 30px;
+  background: rgba(200,239,114,.13);
+  color: #e2ffb5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.agro-hero-left h1 {
+  margin: 22px 0 15px;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(35px, 4vw, 53px);
+  line-height: 1.13;
+  letter-spacing: -1.4px;
+}
+
+.agro-hero-left h1 span {
+  color: #ffd166;
+}
+
+.agro-hero-left > p {
+  max-width: 530px;
+  color: #dceee0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.agro-hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.agro-hero-buttons > button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 19px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #ffd166, #ffad52);
+  color: #50330d;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.agro-hero-buttons > button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.agro-hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d7e9d8;
+  font-size: 11px;
+}
+
+.agro-trust-icon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(255,255,255,.14);
+  color: #d9f99d;
+}
+
+/* HERO ILLUSTRATION */
+
+.agro-hero-art {
+  width: 330px;
+  height: 270px;
+  position: relative;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.agro-art-circle {
+  width: 225px;
+  height: 225px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 50%;
+  background: rgba(220,255,195,.14);
+}
+
+.agro-art-inner {
+  width: 170px;
+  height: 170px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d7f99c, #74bd76);
+  color: #176b39;
+  box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.agro-art-float {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 13px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 12px;
+  background: rgba(255,255,255,.16);
+  backdrop-filter: blur(12px);
+  color: #d9f99d;
+}
+
+.agro-art-float span {
+  font-size: 25px;
+}
+
+.agro-art-float div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.agro-art-float strong {
+  color: white;
+  font-size: 10px;
+}
+
+.agro-art-float small {
+  color: #d8e9d9;
+  font-size: 9px;
+}
+
+.agro-art-float-a {
+  top: 18px;
+  right: -5px;
+}
+
+.agro-art-float-b {
+  bottom: 12px;
+  left: -8px;
+}
+
+.agro-art-leaf {
+  position: absolute;
+  font-size: 28px;
+}
+
+.leaf-a {
+  top: 0;
+  left: 20px;
+}
+
+.leaf-b {
+  bottom: 5px;
+  right: 8px;
+}
+
+/* HERO STATS */
+
+.agro-hero-stats {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 35px;
+  padding-top: 23px;
+  border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.agro-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.agro-stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255,255,255,.13);
+  color: #d9f99d;
+}
+
+.agro-stat-item > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.agro-stat-item strong {
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: 19px;
+}
+
+.agro-stat-item span {
+  color: #d2e6d5;
+  font-size: 10px;
+}
+
+/* MAIN */
+
+.agro-crop-main {
+  width: 90%;
+  max-width: 1400px;
+  margin: 48px auto;
+}
+
+.agro-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.agro-eyebrow {
+  color: #df9138;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.agro-section-heading h2 {
+  margin: 8px 0;
+  color: #214b30;
+  font-family: 'Outfit', sans-serif;
+  font-size: 29px;
+}
+
+.agro-section-heading h2 span {
+  color: #329253;
+}
+
+.agro-section-heading p {
+  color: #819087;
+  font-size: 12px;
+}
+
+.agro-collection-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  border: 1px solid #dcebd8;
+  border-radius: 30px;
+  background: #eff8e9;
+  color: #34834b;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* SEARCH AND FILTERS */
+
+.agro-crop-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.agro-search {
+  min-width: 260px;
+  flex: 1;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #e3ecdf;
+  border-radius: 12px;
+  background: white;
+  color: #42925a;
+  box-shadow: 0 5px 16px rgba(40,80,40,.035);
+}
+
+.agro-search:focus-within {
+  border-color: #79bd78;
+  box-shadow: 0 0 0 3px rgba(35,139,69,.09);
+}
+
+.agro-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #254a31;
+  font-size: 12px;
+}
+
+.agro-search input::placeholder {
+  color: #a3afa5;
+}
+
+.agro-search button {
+  display: grid;
+  place-items: center;
+  border: none;
+  background: transparent;
+  color: #87968a;
+}
+
+.agro-filter-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #637d68;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.agro-filter-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.agro-filter-list button {
+  padding: 9px 13px;
+  border: 1px solid #e1eadc;
+  border-radius: 30px;
+  background: white;
+  color: #718174;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.agro-filter-list button:hover,
+.agro-filter-list button.selected {
+  border-color: #238b45;
+  background: #238b45;
+  color: white;
+}
+
+/* CROP GRID */
+
+.agro-crop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.agro-crop-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e9efe5;
+  border-radius: 19px;
+  background: white;
+  box-shadow: 0 6px 22px rgba(30,70,35,.045);
+  transition: transform .28s ease, box-shadow .28s ease;
+  animation: agriFadeUp .5s ease both;
+}
+
+.agro-crop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(30,70,35,.11);
+}
+
+.agro-card-visual {
+  min-height: 145px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agro-card-pattern {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: -40px;
+  top: -105px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  opacity: .12;
+}
+
+.agro-card-number {
+  position: absolute;
+  top: 15px;
+  left: 17px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.agro-card-emoji {
+  font-size: 55px;
+  filter: drop-shadow(0 7px 8px rgba(0,0,0,.12));
+  transition: transform .3s;
+}
+
+.agro-crop-card:hover .agro-card-emoji {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+.agro-card-label {
+  position: absolute;
+  right: 14px;
+  bottom: 13px;
+  padding: 7px 10px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.72);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+/* THEMES */
+
+.theme-green .agro-card-visual {
+  background: linear-gradient(135deg, #d8f5d5, #b7e9b0);
+  color: #278044;
+}
+
+.theme-orange .agro-card-visual {
+  background: linear-gradient(135deg, #ffedcf, #ffd79e);
+  color: #b97923;
+}
+
+.theme-blue .agro-card-visual {
+  background: linear-gradient(135deg, #d9efff, #b8dcfa);
+  color: #357fb5;
+}
+
+.theme-purple .agro-card-visual {
+  background: linear-gradient(135deg, #eee4ff, #d9c8fa);
+  color: #8158b6;
+}
+
+.theme-pink .agro-card-visual {
+  background: linear-gradient(135deg, #ffe2e9, #ffc7d5);
+  color: #bf6481;
+}
+
+.theme-yellow .agro-card-visual {
+  background: linear-gradient(135deg, #fff3c7, #f9e39a);
+  color: #ad8425;
+}
+
+/* CARD CONTENT */
+
+.agro-card-content {
+  padding: 20px;
+}
+
+.agro-card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.agro-card-title-row h3 {
+  color: #234a30;
+  font-family: 'Outfit', sans-serif;
+  font-size: 21px;
+  text-transform: capitalize;
+}
+
+.agro-scientific {
+  margin-top: 5px;
+  color: #929e94;
+  font-size: 10px;
+  font-style: italic;
+  overflow-wrap: anywhere;
+}
+
+.agro-card-leaf {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #edf7e8;
+  color: #38934f;
+}
+
+.agro-card-description {
+  min-height: 60px;
+  margin-top: 14px;
+  color: #718075;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.agro-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 17px;
+  padding: 16px 0;
+  border-top: 1px solid #edf1eb;
+  border-bottom: 1px solid #edf1eb;
+}
+
+.agro-info-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.agro-info-icon {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.season-icon {
+  background: #fff1dc;
+  color: #d58b31;
+}
+
+.soil-icon {
+  background: #eee8ff;
+  color: #8868c8;
+}
+
+.water-icon {
+  background: #e4f2ff;
+  color: #448fc6;
+}
+
+.agro-info-row > div:last-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.agro-info-row small {
+  color: #9aa69c;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.agro-info-row strong {
+  color: #3c5944;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.agro-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 15px;
+}
+
+.agro-card-bottom > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #77927a;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.agro-card-arrow {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #edf7e9;
+  color: #31894b;
+}
+
+/* LOADING / ERROR / EMPTY */
+
+.agro-crop-state {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px;
+  border: 1px solid #e8efe4;
+  border-radius: 19px;
+  background: white;
+  text-align: center;
+  color: #429458;
+}
+
+.agro-crop-state h3 {
+  margin-top: 7px;
+  color: #28543a;
+  font-family: 'Outfit', sans-serif;
+  font-size: 19px;
+}
+
+.agro-crop-state p {
+  color: #89968c;
+  font-size: 12px;
+}
+
+.agro-state-emoji {
+  font-size: 38px;
+}
+
+.agro-spin {
+  animation: crop-spin 1.2s linear infinite;
+}
+
+.agro-retry {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 9px;
+  background: #238b45;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.agro-retry:hover {
+  background: #14532d;
+  transform: translateY(-2px);
+}
+
+/* BOTTOM BANNER */
+
+.agro-crop-bottom-banner {
+  width: 90%;
+  max-width: 1400px;
+  min-height: 165px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 35px auto;
+  padding: 30px 38px;
+  border: 1px solid #dcebd2;
+  border-radius: 20px;
+  background: linear-gradient(110deg, #e3f6d9, #fff0d9);
+}
+
+.agro-banner-decoration {
+  font-size: 53px;
+}
+
+.agro-crop-bottom-banner > div:nth-child(2) {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.agro-crop-bottom-banner > div:nth-child(2) > span {
+  color: #34884b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.agro-crop-bottom-banner h2 {
+  margin: 8px 0;
+  color: #204c30;
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+}
+
+.agro-crop-bottom-banner p {
+  color: #788a7b;
+  font-size: 11px;
+}
+
+.agro-banner-icon {
+  color: #6ba76d;
+  opacity: .65;
+}
+
+/* FOOTER */
+
+.agro-crop-footer {
+  width: 90%;
+  max-width: 1400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin: 25px auto 0;
+  padding: 20px 0;
+  border-top: 1px solid #e5ece2;
+  color: #8b998e;
+  font-size: 10px;
+}
+
+.agro-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #34864b;
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .agro-crop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .agro-hero-art {
+    width: 260px;
+    transform: scale(.9);
+  }
+
+  .agro-crop-hero {
+    padding: 40px 35px 25px;
+  }
+}
+
+@media (max-width: 750px) {
+  .agro-crop-nav {
+    padding: 12px 4%;
+  }
+
+  .agro-nav-center {
+    display: none;
+  }
+
+  .agro-crop-hero,
+  .agro-crop-main,
+  .agro-crop-bottom-banner,
+  .agro-crop-footer {
+    width: 92%;
+  }
+
+  .agro-hero-inner {
+    gap: 0;
+  }
+
+  .agro-hero-art {
+    display: none;
+  }
+
+  .agro-hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 20px;
+  }
+
+  .agro-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .agro-crop-controls {
+    align-items: flex-start;
+  }
+
+  .agro-search {
+    flex-basis: 100%;
+  }
+
+  .agro-crop-bottom-banner {
+    padding: 24px;
+  }
+
+  .agro-banner-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .agro-crop-nav {
+    min-height: 70px;
+  }
+
+  .agro-brand-symbol {
+    width: 40px;
+    height: 40px;
+  }
+
+  .agro-crop-brand h2 {
+    font-size: 18px;
+  }
+
+  .agro-crop-brand small {
+    font-size: 7px;
+  }
+
+  .agro-nav-back {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+
+  .agro-crop-hero {
+    margin-top: 17px;
+    padding: 30px 21px 23px;
+    border-radius: 18px;
+  }
+
+  .agro-hero-left h1 {
+    font-size: 35px;
+  }
+
+  .agro-hero-left > p {
+    font-size: 11px;
+  }
+
+  .agro-hero-trust {
+    font-size: 9px;
+  }
+
+  .agro-stat-item {
+    gap: 8px;
+  }
+
+  .agro-stat-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .agro-stat-item strong {
+    font-size: 16px;
+  }
+
+  .agro-stat-item span {
+    font-size: 9px;
+  }
+
+  .agro-section-heading h2 {
+    font-size: 24px;
+  }
+
+  .agro-filter-list {
+    width: 100%;
+  }
+
+  .agro-crop-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agro-card-description {
+    min-height: auto;
+  }
+
+  .agro-crop-bottom-banner {
+    gap: 12px;
+    padding: 21px;
+  }
+
+  .agro-banner-decoration {
+    font-size: 35px;
+  }
+
+  .agro-crop-bottom-banner h2 {
+    font-size: 18px;
+  }
+
+  .agro-crop-bottom-banner p {
+    line-height: 1.7;
+  }
+
+  .agro-crop-footer {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   AGROSMART LIVE WEATHER CARD
+========================================= */
+
+.agro-weather-card {
+  width: 100%;
+  margin: 25px 0;
+  padding: 25px;
+  border: 1px solid #e3eddf;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(35, 85, 45, 0.055);
+  color: #254b32;
+}
+
+.agro-weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.agro-weather-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #398d51;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.agro-weather-header h2 {
+  margin: 8px 0 5px;
+  color: #204b30;
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+}
+
+.agro-weather-header p {
+  color: #8b998e;
+  font-size: 11px;
+}
+
+.agro-weather-refresh {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dcebdc;
+  border-radius: 11px;
+  background: #f0f8ed;
+  color: #348b4c;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.agro-weather-refresh:hover {
+  background: #238b45;
+  color: white;
+  transform: rotate(20deg);
+}
+
+.agro-weather-refresh:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+/* LOCATION SEARCH */
+
+.agro-weather-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 45px;
+  margin-bottom: 22px;
+  padding: 5px 7px 5px 13px;
+  border: 1px solid #e3ecdf;
+  border-radius: 11px;
+  background: #fafcf9;
+  color: #48945b;
+}
+
+.agro-weather-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #294d34;
+  font-size: 12px;
+}
+
+.agro-weather-search input::placeholder {
+  color: #a0aca1;
+}
+
+.agro-weather-search button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 8px;
+  background: #258b48;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.agro-weather-search button:hover {
+  background: #145b30;
+}
+
+.agro-weather-search button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/* CURRENT WEATHER */
+
+.agro-weather-main {
+  padding: 21px;
+  border-radius: 16px;
+  background: linear-gradient(115deg, #174c31, #27834a 65%, #7cae53);
+  color: white;
+}
+
+.agro-weather-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #e0f1dc;
+  font-size: 11px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.agro-weather-current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 13px;
+}
+
+.agro-weather-temperature h1 {
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-size: 65px;
+  line-height: 1;
+}
+
+.agro-weather-temperature h1 sup {
+  font-size: 28px;
+  vertical-align: top;
+}
+
+.agro-weather-temperature p {
+  margin-top: 9px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.agro-weather-temperature > span {
+  display: block;
+  margin-top: 5px;
+  color: #d6ead9;
+  font-size: 10px;
+}
+
+.agro-weather-big-icon {
+  width: 115px;
+  height: 115px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #ffdf8a;
+}
+
+/* WEATHER METRICS */
+
+.agro-weather-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.agro-weather-metric {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 10px;
+  border: 1px solid #edf1e9;
+  border-radius: 12px;
+  background: #fcfdfb;
+}
+
+.weather-metric-icon {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.weather-metric-icon.humidity {
+  background: #e4f2ff;
+  color: #428dc9;
+}
+
+.weather-metric-icon.wind {
+  background: #e7f5ed;
+  color: #39945b;
+}
+
+.weather-metric-icon.rain {
+  background: #e8efff;
+  color: #627fc8;
+}
+
+.weather-metric-icon.temperature {
+  background: #fff0df;
+  color: #dc9340;
+}
+
+.agro-weather-metric > div:last-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.agro-weather-metric span {
+  color: #8c9a8e;
+  font-size: 9px;
+}
+
+.agro-weather-metric strong {
+  color: #31583b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* FORECAST */
+
+.agro-weather-forecast {
+  margin-top: 20px;
+  padding: 17px;
+  border: 1px solid #e9efe5;
+  border-radius: 14px;
+  background: #f9fcf7;
+}
+
+.agro-forecast-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.agro-forecast-heading h3 {
+  color: #31583b;
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+}
+
+.agro-forecast-heading span {
+  color: #92a093;
+  font-size: 9px;
+}
+
+.agro-forecast-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.agro-forecast-condition {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #dc9c37;
+}
+
+.agro-forecast-condition span {
+  color: #526d57;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.agro-forecast-temperature strong {
+  color: #2c5939;
+  font-size: 20px;
+}
+
+.agro-forecast-temperature span {
+  color: #91a092;
+  font-size: 11px;
+}
+
+.agro-sun-times {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid #e8eee5;
+}
+
+.agro-sun-times > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #d79a39;
+}
+
+.agro-sun-times span {
+  color: #849387;
+  font-size: 10px;
+}
+
+.agro-sun-times strong {
+  color: #355a3e;
+  font-size: 10px;
+}
+
+/* FOOTER */
+
+.agro-weather-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+  color: #91a094;
+  font-size: 9px;
+}
+
+.agro-weather-footer > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.weather-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38ad5b;
+  box-shadow: 0 0 0 4px rgba(56,173,91,.12);
+}
+
+/* LOADING AND ERROR */
+
+.agro-weather-loading,
+.agro-weather-error {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #398d51;
+  text-align: center;
+}
+
+.agro-weather-loading p,
+.agro-weather-error p {
+  color: #829187;
+  font-size: 11px;
+}
+
+.agro-weather-error button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #238b45;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.weather-spinning {
+  animation: weatherRotate 1s linear infinite;
+}
+
+@keyframes weatherRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .agro-weather-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .agro-weather-card {
+    padding: 16px;
+  }
+
+  .agro-weather-header h2 {
+    font-size: 20px;
+  }
+
+  .agro-weather-temperature h1 {
+    font-size: 53px;
+  }
+
+  .agro-weather-big-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .agro-weather-big-icon svg {
+    width: 62px;
+    height: 62px;
+  }
+
+  .agro-weather-metric {
+    padding: 10px 7px;
+    gap: 6px;
+  }
+
+  .agro-weather-metric strong {
+    font-size: 11px;
+  }
+
+  .agro-weather-search button {
+    padding: 9px;
+    font-size: 9px;
+  }
+
+  .agro-sun-times {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =====================================
+   AGROSMART AI CHATBOT
+===================================== */
+
+.agro-chat-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f9f5;
+  color: #183b29;
+  font-family: inherit;
+}
+
+/* Sidebar */
+
+.agro-chat-sidebar {
+  width: 270px;
+  min-width: 270px;
+  background: #123d2a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 18px;
+}
+
+.agro-chat-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  padding: 0 8px;
+}
+
+.agro-chat-logo {
+  width: 46px;
+  height: 46px;
+  background: #d9f99d;
+  color: #14532d;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+}
+
+.agro-chat-brand h2 {
+  font-size: 20px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.agro-chat-brand span {
+  font-size: 11px;
+  color: #c5dfca;
+}
+
+.agro-new-chat {
+  width: 100%;
+  border: 1px solid #548467;
+  background: #23583d;
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.agro-new-chat:hover {
+  background: #34744f;
+  transform: translateY(-2px);
+}
+
+.agro-chat-sidebar-content {
+  margin-top: 38px;
+}
+
+.agro-sidebar-label {
+  color: #a8c9b1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  padding-left: 10px;
+  margin-bottom: 14px;
+}
+
+.agro-sidebar-active {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 12px;
+  background: #2c6345;
+  border-radius: 11px;
+  font-size: 13px;
+  color: #eaffdf;
+}
+
+.agro-chat-sidebar-bottom {
+  margin-top: auto;
+}
+
+.agro-ai-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 10px;
+  font-size: 12px;
+  color: #c7e5cc;
+  border-bottom: 1px solid #426c51;
+  margin-bottom: 18px;
+}
+
+.agro-status-dot,
+.agro-online-dot {
+  width: 8px;
+  height: 8px;
+  background: #72e69a;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.agro-back-dashboard {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.agro-back-dashboard:hover {
+  background: #23583d;
+}
+
+/* Main Chat */
+
+.agro-chat-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.agro-chat-header {
+  min-height: 82px;
+  background: white;
+  border-bottom: 1px solid #e7eee6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 35px;
+  gap: 15px;
+}
+
+.agro-chat-header-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.agro-chat-header-icon {
+  width: 45px;
+  height: 45px;
+  background: #e6f5e5;
+  color: #278449;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+}
+
+.agro-chat-header h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+  color: #173d29;
+}
+
+.agro-chat-header p {
+  margin: 0;
+  color: #819084;
+  font-size: 12px;
+}
+
+.agro-online-dot {
+  width: 7px;
+  height: 7px;
+  margin-right: 5px;
+}
+
+.agro-clear-chat {
+  border: 1px solid #e2eae0;
+  background: white;
+  color: #687b6d;
+  padding: 10px 14px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.agro-clear-chat:hover {
+  color: #dc5555;
+  border-color: #f0caca;
+}
+
+/* Chat Content */
+
+.agro-chat-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 35px 25px;
+}
+
+.agro-chat-welcome {
+  max-width: 850px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.agro-welcome-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #dcfce7, #bef264);
+  color: #287c42;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 25px rgba(49, 130, 75, 0.12);
+}
+
+.agro-welcome-tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #4a9a60;
+  font-weight: 800;
+  margin-bottom: 13px;
+}
+
+.agro-chat-welcome h1 {
+  font-size: clamp(27px, 4vw, 40px);
+  color: #173e29;
+  line-height: 1.25;
+  margin: 0 0 15px;
+}
+
+.agro-chat-welcome h1 span {
+  color: #4a9c51;
+}
+
+.agro-chat-welcome > p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #7b8b7e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Suggestion Cards */
+
+.agro-suggestions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 38px;
+  text-align: left;
+}
+
+.agro-suggestion-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e8eee5;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+  text-align: left;
+}
+
+.agro-suggestion-card:hover {
+  transform: translateY(-4px);
+  border-color: #83c68b;
+  box-shadow: 0 10px 25px rgba(37, 105, 52, 0.08);
+}
+
+.agro-suggestion-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  background: #edf8e9;
+  color: #3c914d;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+}
+
+.agro-suggestion-card h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #285337;
+}
+
+.agro-suggestion-card p {
+  margin: 0;
+  color: #8b978d;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Messages */
+
+.agro-messages {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.agro-message {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+}
+
+.agro-user-message {
+  flex-direction: row-reverse;
+}
+
+.agro-message-avatar {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+
+.agro-ai-message .agro-message-avatar {
+  background: #e1f4df;
+  color: #318447;
+}
+
+.agro-user-message .agro-message-avatar {
+  background: #dce8ff;
+  color: #4168a5;
+}
+
+.agro-message-body {
+  max-width: 78%;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.agro-user-message .agro-message-body {
+  align-items: flex-end;
+}
+
+.agro-message-name {
+  font-size: 11px;
+  color: #89988c;
+  font-weight: 700;
+}
+
+.agro-message-text {
+  background: white;
+  border: 1px solid #e7eee5;
+  padding: 15px 18px;
+  border-radius: 4px 15px 15px 15px;
+  font-size: 14px;
+  color: #405c48;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.agro-user-message .agro-message-text {
+  background: #e8f5e8;
+  border-color: #d5ebd5;
+  border-radius: 15px 4px 15px 15px;
+}
+
+.agro-typing {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: white;
+  padding: 14px 17px;
+  border-radius: 12px;
+  color: #7b9380;
+  font-size: 12px;
+}
+
+.agro-spinner {
+  animation: agroSpin 1s linear infinite;
+}
+
+@keyframes agroSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Input Area */
+
+.agro-chat-input-area {
+  padding: 18px 25px 15px;
+  background: #f6f9f5;
+  border-top: 1px solid #e6eee4;
+}
+
+.agro-chat-input-box {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  background: white;
+  border: 1px solid #dfe9dd;
+  border-radius: 16px;
+  padding: 10px 12px 10px 18px;
+  box-shadow: 0 5px 20px rgba(33, 86, 42, 0.05);
+}
+
+.agro-chat-input-box:focus-within {
+  border-color: #79bd7e;
+  box-shadow: 0 0 0 3px rgba(91, 171, 97, 0.09);
+}
+
+.agro-chat-input-box textarea {
+  flex: 1;
+  min-width: 0;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #274b32;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  max-height: 120px;
+  padding: 9px 0;
+}
+
+.agro-chat-input-box textarea::placeholder {
+  color: #a1afa2;
+}
+
+.agro-send-button {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  border: none;
+  background: #278747;
+  color: white;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.agro-send-button:hover:not(:disabled) {
+  background: #176c34;
+  transform: scale(1.05);
+}
+
+.agro-send-button:disabled {
+  background: #c8d9c8;
+  cursor: not-allowed;
+}
+
+.agro-chat-disclaimer {
+  max-width: 850px;
+  margin: 11px auto 0;
+  text-align: center;
+  color: #9aa69a;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .agro-chat-sidebar {
+    width: 65px;
+    min-width: 65px;
+    padding: 20px 8px;
+  }
+
+  .agro-chat-brand {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .agro-chat-brand > div:last-child,
+  .agro-new-chat,
+  .agro-chat-sidebar-content,
+  .agro-chat-sidebar-bottom > div,
+  .agro-back-dashboard {
+    font-size: 0;
+  }
+
+  .agro-chat-brand h2,
+  .agro-chat-brand span {
+    display: none;
+  }
+
+  .agro-new-chat {
+    padding: 12px 5px;
+  }
+
+  .agro-chat-sidebar-bottom {
+    display: flex;
+    justify-content: center;
+  }
+
+  .agro-back-dashboard {
+    justify-content: center;
+  }
+
+  .agro-chat-header {
+    padding: 12px 15px;
+  }
+
+  .agro-clear-chat span {
+    display: none;
+  }
+
+  .agro-chat-content {
+    padding: 20px 13px;
+  }
+
+  .agro-suggestions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agro-chat-input-area {
+    padding: 12px;
+  }
+
+  .agro-message-body {
+    max-width: 88%;
+  }
+}
+
+@media (max-width: 420px) {
+  .agro-chat-sidebar {
+    width: 55px;
+    min-width: 55px;
+  }
+
+  .agro-chat-header h3 {
+    font-size: 13px;
+  }
+
+  .agro-chat-header p {
+    font-size: 10px;
+  }
+
+  .agro-chat-welcome h1 {
+    font-size: 26px;
+  }
+}
+
