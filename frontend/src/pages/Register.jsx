@@ -10,6 +10,9 @@ import {
   Mail
 } from "lucide-react";
 
+// RENDER BACKEND API
+const API = "https://fullstack-ai-crop-recommendation-1.onrender.com/api";
+
 function Register() {
   const navigate = useNavigate();
 
@@ -24,7 +27,7 @@ function Register() {
     setLoading(true);
 
     try {
-      const response = await axios.post("/api/auth/register", {
+      const response = await axios.post(`${API}/auth/register`, {
         name: name.trim(),
         email: email.trim().toLowerCase()
       });
@@ -53,12 +56,14 @@ function Register() {
   return (
     <div className="auth-page">
       <section className="auth-visual">
+
         <div className="brand">
           <Sprout size={32} />
           <span>AgroSmart</span>
         </div>
 
         <div className="visual-content">
+
           <span className="welcome-tag">
             JOIN THE SMART FARMING REVOLUTION
           </span>
@@ -80,14 +85,17 @@ function Register() {
             <div><CloudSun /> Real-Time Weather Insights</div>
             <div><TrendingUp /> Data-Driven Farming</div>
           </div>
+
         </div>
 
         <div className="visual-footer">
           Growing a smarter agricultural future 🌱
         </div>
+
       </section>
 
       <section className="auth-form-section">
+
         <div className="auth-form-card">
 
           <div className="mobile-brand">
@@ -110,7 +118,9 @@ function Register() {
           )}
 
           <form onSubmit={handleRegister}>
+
             <label>Full Name</label>
+
             <input
               type="text"
               placeholder="Enter your full name"
@@ -120,6 +130,7 @@ function Register() {
             />
 
             <label>Email Address</label>
+
             <input
               type="email"
               placeholder="name@example.com"
@@ -131,6 +142,7 @@ function Register() {
             <button type="submit" disabled={loading}>
               {loading ? "Sending OTP..." : "Send OTP →"}
             </button>
+
           </form>
 
           <div className="form-bottom">
@@ -139,7 +151,9 @@ function Register() {
           </div>
 
         </div>
+
       </section>
+
     </div>
   );
 }

@@ -6,6 +6,9 @@ import axios from "axios";
 import { auth, googleProvider } from "../firebase";
 import { Leaf, Mail, ShieldCheck, ArrowLeft } from "lucide-react";
 
+// RENDER BACKEND API
+const API = "https://fullstack-ai-crop-recommendation-1.onrender.com/api";
+
 function Login() {
   const navigate = useNavigate();
 
@@ -25,7 +28,7 @@ function Login() {
       setSuccess("");
       setLoading(true);
 
-      const response = await axios.post("/api/auth/login-otp", {
+      const response = await axios.post(`${API}/auth/login-otp`, {
         email: email.trim().toLowerCase()
       });
 
@@ -53,7 +56,7 @@ function Login() {
       setSuccess("");
       setLoading(true);
 
-      const response = await axios.post("/api/auth/verify-login-otp", {
+      const response = await axios.post(`${API}/auth/verify-login-otp`, {
         email: email.trim().toLowerCase(),
         otp
       });
@@ -83,7 +86,7 @@ function Login() {
     }
   };
 
-  // GOOGLE LOGIN - KEEPING FIREBASE AUTHENTICATION
+  // GOOGLE LOGIN
   const handleGoogleLogin = async () => {
     try {
       setError("");
@@ -94,7 +97,7 @@ function Login() {
 
       const idToken = await result.user.getIdToken();
 
-      const response = await axios.post("/api/auth/google", {
+      const response = await axios.post(`${API}/auth/google`, {
         idToken
       });
 
