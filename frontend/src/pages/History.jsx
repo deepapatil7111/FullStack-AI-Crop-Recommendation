@@ -24,7 +24,7 @@ import {
 
 import "./History.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://fullstack-ai-crop-recommendation-1.onrender.com/api";
 
 function History() {
   const navigate = useNavigate();

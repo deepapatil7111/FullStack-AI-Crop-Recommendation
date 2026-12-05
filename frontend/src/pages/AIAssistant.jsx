@@ -97,7 +97,7 @@ function AIAssistant() {
     try {
       // SEND REQUEST TO BACKEND
       const response = await axios.post(
-        "http://localhost:5000/api/chat/ask",
+        "https://fullstack-ai-crop-recommendation-1.onrender.com/api/chat/ask",
         {
           question: text,
           history: messages.slice(-20),
